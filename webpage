@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clube de Futebol FC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1 class="titulo-principal">Clube de Futebol FC</h1>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Notícias</a></li>
+                <li><a href="#">Classificação</a></li>
+                <li><a href="#">Elenco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+        <section class="secao-noticias">
+            <h2>Últimas Notícias</h2>
+            <article class="noticia">
+                <h3>Grande Vitória em Jogo Clássico</h3>
+                <p>O time principal do Clube de Futebol FC venceu o seu rival por 3 a 1 em uma partida emocionante no último sábado.</p>
+                <a href="#" class="ler-mais">Ler mais...</a>
+            </article>
+            <article class="noticia">
+                <h3>Novo Jogador é Anunciado</h3>
+                <p>O atacante João da Silva foi contratado e promete ser um grande reforço para a temporada.</p>
+                <a href="#" class="ler-mais">Ler mais...</a>
+            </article>
+        </section>
+
+        <section class="secao-classificacao">
+            <h2>Tabela de Classificação</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Posição</th>
+                        <th>Time</th>
+                        <th>Pontos</th>
+                        <th>Jogos</th>
+                        <th>Vitórias</th>
+                        <th>Derrotas</th>
+                        <th>Empates</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Clube de Futebol FC</td>
+                        <td>30</td>
+                        <td>15</td>
+                        <td>9</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Rival Futebol Clube</td>
+                        <td>28</td>
+                        <td>15</td>
+                        <td>8</td>
+                        <td>3</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>União Esportiva</td>
+                        <td>25</td>
+                        <td>15</td>
+                        <td>7</td>
+                        <td>4</td>
+                        <td>4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2025 Clube de Futebol FC. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
